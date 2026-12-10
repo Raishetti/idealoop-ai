@@ -1,7 +1,9 @@
 node_modules/
 dist/
 coverage/
-models/
+# Downloaded ML model files (not TypeScript source)
+/models/
+backend/models/
 *.log
 *.tsbuildinfo
 

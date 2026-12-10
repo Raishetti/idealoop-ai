@@ -1,0 +1,38 @@
+services:
+  - type: web
+    name: idealoop-backend
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    plan: free
+    region: oregon
+    branch: main
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3000
+      - key: LOG_LEVEL
+        value: info
+      - key: EMBEDDING_PROVIDER
+        value: none
+      - key: LLM_PROVIDER
+        value: none
+      - key: LLM_FALLBACK_PROVIDER
+        value: none
+      - key: DEMO_MODE
+        value: false
+      - key: JWT_ACCESS_TTL
+        value: 15m
+      - key: REFRESH_TOKEN_TTL_DAYS
+        value: 7
+      # --- Secrets: set these manually in the Render dashboard (never commit real values) ---
+      - key: DATABASE_URL
+        sync: false
+      - key: DATABASE_URL_UNPOOLED
+        sync: false
+      - key: JWT_ACCESS_SECRET
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false

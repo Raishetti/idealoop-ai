@@ -1,0 +1,4 @@
+{"001":{"dept":"QA","title":"Automated QA Environment Booking Bot","description":"A Slack bot that lets QA engineers reserve staging servers in 2-hour blocks and auto-releases them if idle, preventing accidental overwrites during regression runs."},
+ "P1":{"dept":"QA","title":"Test env reservation assistant","description":"A chat assistant where testers can book the pre-prod boxes for two hours at a time; unused bookings expire automatically so nobody clobbers a regression cycle."},
+ "P2":{"dept":"DEV","title":"Self-service sandbox claims","description":"Engineers claim a shared test environment through a chatbot, and the claim is freed when the environment sits unused, so regression suites are not overwritten."},
+ "N1":{"dept":"ADMIN","title":"Meeting room booking kiosk","description":"A tablet outside each meeting room that lets staff book the room in 30-minute slots and releases it automatically if nobody checks in."}}

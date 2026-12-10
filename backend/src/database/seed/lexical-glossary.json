@@ -1,0 +1,472 @@
+{
+ "_note": "Domain glossary for the lexical duplicate-detection fallback (ADR-030). Each group maps synonyms to one canonical token before TF-IDF. Keep groups generic (vocabulary, not idea-specific phrases). Longer phrases are matched first.",
+ "groups": [
+  {
+   "canonical": "env_test",
+   "terms": [
+    "staging server",
+    "staging servers",
+    "staging environment",
+    "test environment",
+    "test environments",
+    "qa environment",
+    "qa environments",
+    "lower environment",
+    "lower environments",
+    "staging",
+    "sandbox",
+    "non-production"
+   ]
+  },
+  {
+   "canonical": "env_prod",
+   "terms": [
+    "production",
+    "prod",
+    "live environment"
+   ]
+  },
+  {
+   "canonical": "reserve",
+   "terms": [
+    "reserve",
+    "reservation",
+    "booking",
+    "book",
+    "lock",
+    "locks",
+    "lock manager",
+    "scheduler",
+    "schedule",
+    "calendar",
+    "slot",
+    "blocks"
+   ]
+  },
+  {
+   "canonical": "chat_tool",
+   "terms": [
+    "slack bot",
+    "slack",
+    "microsoft teams",
+    "teams",
+    "chatbot",
+    "chat bot",
+    "bot"
+   ]
+  },
+  {
+   "canonical": "deploy",
+   "terms": [
+    "deploy",
+    "deploying",
+    "deployment",
+    "deployments",
+    "release",
+    "releases",
+    "ship"
+   ]
+  },
+  {
+   "canonical": "pipeline_ci",
+   "terms": [
+    "ci/cd",
+    "ci cd",
+    "ci pipeline",
+    "ci/cd pipelines",
+    "build pipeline",
+    "jenkins",
+    "github actions"
+   ]
+  },
+  {
+   "canonical": "idle_release",
+   "terms": [
+    "idle",
+    "auto-release",
+    "auto-releases",
+    "auto release",
+    "spins down",
+    "spin down",
+    "teardown",
+    "auto-teardown",
+    "shut down",
+    "scale to zero"
+   ]
+  },
+  {
+   "canonical": "conflict",
+   "terms": [
+    "clash",
+    "clashing",
+    "collision",
+    "collisions",
+    "overwrite",
+    "overwrites",
+    "conflict",
+    "conflicts"
+   ]
+  },
+  {
+   "canonical": "testing",
+   "terms": [
+    "regression run",
+    "regression runs",
+    "regression",
+    "automated tests",
+    "automated test",
+    "test run",
+    "testers",
+    "tester",
+    "qa engineers",
+    "qa engineer",
+    "testing",
+    "tests",
+    "test"
+   ]
+  },
+  {
+   "canonical": "unit_test",
+   "terms": [
+    "unit test",
+    "unit tests",
+    "test coverage",
+    "code coverage"
+   ]
+  },
+  {
+   "canonical": "container",
+   "terms": [
+    "container",
+    "containers",
+    "pod",
+    "pods",
+    "kubernetes",
+    "k8s",
+    "docker"
+   ]
+  },
+  {
+   "canonical": "cloud_cost",
+   "terms": [
+    "cloud cost",
+    "cloud costs",
+    "cloud spend",
+    "infrastructure cost",
+    "hosting cost"
+   ]
+  },
+  {
+   "canonical": "code_review",
+   "terms": [
+    "pull request",
+    "pull requests",
+    "pr review",
+    "code review",
+    "merge request"
+   ]
+  },
+  {
+   "canonical": "db_migration",
+   "terms": [
+    "migration script",
+    "migration scripts",
+    "schema change",
+    "schema changes",
+    "alter statement",
+    "alter statements",
+    "ddl"
+   ]
+  },
+  {
+   "canonical": "database",
+   "terms": [
+    "database",
+    "databases",
+    "db",
+    "sql",
+    "postgres",
+    "mysql",
+    "oracle"
+   ]
+  },
+  {
+   "canonical": "db_index",
+   "terms": [
+    "index",
+    "indexes",
+    "indices",
+    "missing index"
+   ]
+  },
+  {
+   "canonical": "rollback",
+   "terms": [
+    "rollback",
+    "roll back",
+    "revert",
+    "undo"
+   ]
+  },
+  {
+   "canonical": "hotfix",
+   "terms": [
+    "hotfix",
+    "hotfixes",
+    "production incident",
+    "incident",
+    "outage"
+   ]
+  },
+  {
+   "canonical": "snapshot_copy",
+   "terms": [
+    "snapshot",
+    "snapshots",
+    "clone",
+    "cloned",
+    "copy of production",
+    "data refresh",
+    "refresh"
+   ]
+  },
+  {
+   "canonical": "pii",
+   "terms": [
+    "pii",
+    "personal data",
+    "customer data",
+    "sensitive data",
+    "personally identifiable"
+   ]
+  },
+  {
+   "canonical": "id_number",
+   "terms": [
+    "pan",
+    "aadhaar",
+    "ssn",
+    "national id",
+    "tax id"
+   ]
+  },
+  {
+   "canonical": "contact_data",
+   "terms": [
+    "email address",
+    "emails",
+    "phone number",
+    "phone numbers",
+    "mobile number"
+   ]
+  },
+  {
+   "canonical": "masking",
+   "terms": [
+    "masking",
+    "mask",
+    "masks",
+    "sanitization",
+    "sanitisation",
+    "sanitize",
+    "anonymize",
+    "anonymise",
+    "obfuscate",
+    "redact"
+   ]
+  },
+  {
+   "canonical": "compliance",
+   "terms": [
+    "compliance",
+    "audit",
+    "audits",
+    "regulatory",
+    "privacy audit",
+    "data privacy"
+   ]
+  },
+  {
+   "canonical": "leave",
+   "terms": [
+    "leave",
+    "leaves",
+    "holiday",
+    "holidays",
+    "ooo",
+    "out of office",
+    "vacation",
+    "time off",
+    "absence"
+   ]
+  },
+  {
+   "canonical": "hr_system",
+   "terms": [
+    "hrms",
+    "hris",
+    "hr system",
+    "hr records",
+    "leave records"
+   ]
+  },
+  {
+   "canonical": "billing",
+   "terms": [
+    "billing",
+    "billing sheet",
+    "billing sheets",
+    "invoice",
+    "invoices",
+    "invoicing",
+    "timesheet",
+    "timesheets"
+   ]
+  },
+  {
+   "canonical": "month_end",
+   "terms": [
+    "month-end",
+    "month end",
+    "monthly close",
+    "period close"
+   ]
+  },
+  {
+   "canonical": "dispute",
+   "terms": [
+    "dispute",
+    "disputes",
+    "mismatch",
+    "mismatches",
+    "discrepancy",
+    "discrepancies"
+   ]
+  },
+  {
+   "canonical": "client",
+   "terms": [
+    "client",
+    "clients",
+    "customer",
+    "customers",
+    "account"
+   ]
+  },
+  {
+   "canonical": "ai_assist",
+   "terms": [
+    "ai",
+    "artificial intelligence",
+    "machine learning",
+    "ml",
+    "llm",
+    "ai-assisted",
+    "ai assisted"
+   ]
+  },
+  {
+   "canonical": "legacy_code",
+   "terms": [
+    "old code",
+    "legacy code",
+    "legacy",
+    "existing code"
+   ]
+  },
+  {
+   "canonical": "automate",
+   "terms": [
+    "automate",
+    "automated",
+    "automatic",
+    "automatically",
+    "auto"
+   ]
+  },
+  {
+   "canonical": "coffee",
+   "terms": [
+    "coffee",
+    "espresso",
+    "coffee machine",
+    "tea",
+    "beverage"
+   ]
+  },
+  {
+   "canonical": "pantry",
+   "terms": [
+    "pantry",
+    "kitchen",
+    "cafeteria",
+    "canteen",
+    "break room"
+   ]
+  },
+  {
+   "canonical": "office_floor",
+   "terms": [
+    "floor",
+    "wing",
+    "office",
+    "building"
+   ]
+  },
+  {
+   "canonical": "employee_wellbeing",
+   "terms": [
+    "employee mood",
+    "morale",
+    "wellbeing",
+    "well-being",
+    "happiness",
+    "satisfaction"
+   ]
+  },
+  {
+   "canonical": "time_saved",
+   "terms": [
+    "hours/week",
+    "hours/month",
+    "hours per week",
+    "hours per month",
+    "save time",
+    "saves time",
+    "time saving"
+   ]
+  },
+  {
+   "canonical": "cost_saving",
+   "terms": [
+    "cut costs",
+    "cuts costs",
+    "cost saving",
+    "reduce cost",
+    "reduces cost",
+    "savings"
+   ]
+  },
+  {
+   "canonical": "notify",
+   "terms": [
+    "notify",
+    "notification",
+    "alert",
+    "alerts",
+    "flag",
+    "flags"
+   ]
+  },
+  {
+   "canonical": "approval",
+   "terms": [
+    "approval",
+    "approve",
+    "sign-off",
+    "sign off",
+    "signoff"
+   ]
+  }
+ ]
+}

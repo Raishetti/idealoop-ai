@@ -1,0 +1,19 @@
+/* Design tokens (docs/03-design/design-system.md). RGB triplets so Tailwind can apply opacity. */
+:root {
+  --ink: 27 36 48;           /* #1B2430 */
+  --ink-muted: 91 102 117;   /* #5B6675 */
+  --canvas: 243 245 247;     /* #F3F5F7 */
+  --surface: 255 255 255;
+  --line: 220 225 231;       /* #DCE1E7 decorative */
+  --line-strong: 125 135 150;/* #7D8796 control boundaries */
+  --pine: 21 94 82;          /* #155E52 human actions */
+  --pine-dark: 14 69 60;
+  --pine-tint: 227 240 237;
+  --marigold: 224 162 27;    /* #E0A21B AI mark, decorative only */
+  --marigold-ink: 122 83 0;  /* #7A5300 */
+  --marigold-tint: 253 244 220;
+  --success: 39 107 67;   --success-tint: 230 242 234;
+  --warning: 154 74 12;   --warning-tint: 251 235 221;
+  --danger: 179 38 30;    --danger-tint: 249 227 225;
+  --info: 47 101 153;     --info-tint: 227 236 246;
+}

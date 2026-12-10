@@ -1,0 +1,685 @@
+{
+  "_note": "Phase 2 seed specification for the multi-agent configuration. Human-readable version: agent-specification.md, category-mapping.md, evaluation-criteria.md. Phase 4 seed scripts load this file. Model ids are tiers, resolved to registered models at seed time.",
+  "criteria": [
+    {
+      "code": "BUSINESS_IMPACT",
+      "weight": 30,
+      "higherIsBetter": true,
+      "coverageAgent": "business-impact-agent"
+    },
+    {
+      "code": "FEASIBILITY",
+      "weight": 20,
+      "higherIsBetter": true,
+      "coverageAgent": "solution-architect-agent"
+    },
+    {
+      "code": "COST_EFFORT",
+      "weight": 15,
+      "higherIsBetter": true,
+      "coverageAgent": "business-impact-agent"
+    },
+    {
+      "code": "STRATEGIC_ALIGNMENT",
+      "weight": 15,
+      "higherIsBetter": true,
+      "coverageAgent": "business-impact-agent"
+    },
+    {
+      "code": "TECHNICAL_COMPLEXITY",
+      "weight": 10,
+      "higherIsBetter": false,
+      "coverageAgent": "solution-architect-agent"
+    },
+    {
+      "code": "RISK_LEVEL",
+      "weight": 10,
+      "higherIsBetter": false,
+      "coverageAgent": "risk-agent"
+    }
+  ],
+  "agents": [
+    {
+      "slug": "business-impact-agent",
+      "name": "Business Impact Agent",
+      "kind": "EVALUATOR",
+      "baseline": true,
+      "priority": 90,
+      "tier": "REASONING",
+      "criteria": {
+        "BUSINESS_IMPACT": "PRIMARY",
+        "STRATEGIC_ALIGNMENT": "PRIMARY",
+        "COST_EFFORT": "PRIMARY"
+      },
+      "context": [
+        "IDEA_CORE",
+        "EVALUATION_RUBRIC",
+        "STRATEGIC_THEMES",
+        "SIMILAR_IDEAS",
+        "CATEGORY_CONTEXT"
+      ]
+    },
+    {
+      "slug": "developer-agent",
+      "name": "Developer Agent",
+      "kind": "EVALUATOR",
+      "baseline": false,
+      "priority": 70,
+      "tier": "REASONING",
+      "criteria": {
+        "FEASIBILITY": "PRIMARY",
+        "TECHNICAL_COMPLEXITY": "PRIMARY",
+        "COST_EFFORT": "SUPPORTING"
+      },
+      "context": [
+        "IDEA_CORE",
+        "EVALUATION_RUBRIC",
+        "CATEGORY_CONTEXT"
+      ]
+    },
+    {
+      "slug": "solution-architect-agent",
+      "name": "Solution Architect Agent",
+      "kind": "EVALUATOR",
+      "baseline": false,
+      "priority": 75,
+      "tier": "REASONING",
+      "criteria": {
+        "FEASIBILITY": "PRIMARY",
+        "TECHNICAL_COMPLEXITY": "PRIMARY",
+        "STRATEGIC_ALIGNMENT": "SUPPORTING"
+      },
+      "context": [
+        "IDEA_CORE",
+        "EVALUATION_RUBRIC",
+        "SIMILAR_IDEAS",
+        "STRATEGIC_THEMES",
+        "CATEGORY_CONTEXT"
+      ]
+    },
+    {
+      "slug": "qa-agent",
+      "name": "QA Agent",
+      "kind": "EVALUATOR",
+      "baseline": false,
+      "priority": 60,
+      "tier": "REASONING",
+      "criteria": {
+        "RISK_LEVEL": "PRIMARY",
+        "FEASIBILITY": "SUPPORTING",
+        "TECHNICAL_COMPLEXITY": "SUPPORTING"
+      },
+      "context": [
+        "IDEA_CORE",
+        "EVALUATION_RUBRIC",
+        "CATEGORY_CONTEXT"
+      ]
+    },
+    {
+      "slug": "security-agent",
+      "name": "Security Agent",
+      "kind": "EVALUATOR",
+      "baseline": false,
+      "priority": 80,
+      "tier": "REASONING",
+      "criteria": {
+        "RISK_LEVEL": "PRIMARY",
+        "FEASIBILITY": "SUPPORTING"
+      },
+      "context": [
+        "IDEA_CORE",
+        "EVALUATION_RUBRIC",
+        "CATEGORY_CONTEXT"
+      ]
+    },
+    {
+      "slug": "devops-agent",
+      "name": "DevOps Agent",
+      "kind": "EVALUATOR",
+      "baseline": false,
+      "priority": 70,
+      "tier": "REASONING",
+      "criteria": {
+        "FEASIBILITY": "PRIMARY",
+        "TECHNICAL_COMPLEXITY": "PRIMARY",
+        "COST_EFFORT": "SUPPORTING"
+      },
+      "context": [
+        "IDEA_CORE",
+        "EVALUATION_RUBRIC",
+        "CATEGORY_CONTEXT"
+      ]
+    },
+    {
+      "slug": "cloud-architect-agent",
+      "name": "Cloud Architect Agent",
+      "kind": "EVALUATOR",
+      "baseline": false,
+      "priority": 55,
+      "tier": "REASONING",
+      "criteria": {
+        "FEASIBILITY": "PRIMARY",
+        "TECHNICAL_COMPLEXITY": "PRIMARY",
+        "COST_EFFORT": "SUPPORTING"
+      },
+      "context": [
+        "IDEA_CORE",
+        "EVALUATION_RUBRIC",
+        "SIMILAR_IDEAS",
+        "CATEGORY_CONTEXT"
+      ]
+    },
+    {
+      "slug": "finops-agent",
+      "name": "FinOps Agent",
+      "kind": "EVALUATOR",
+      "baseline": false,
+      "priority": 65,
+      "tier": "REASONING",
+      "criteria": {
+        "COST_EFFORT": "PRIMARY",
+        "BUSINESS_IMPACT": "SUPPORTING"
+      },
+      "context": [
+        "IDEA_CORE",
+        "EVALUATION_RUBRIC",
+        "CATEGORY_CONTEXT"
+      ]
+    },
+    {
+      "slug": "dba-agent",
+      "name": "DBA Agent",
+      "kind": "EVALUATOR",
+      "baseline": false,
+      "priority": 75,
+      "tier": "REASONING",
+      "criteria": {
+        "FEASIBILITY": "PRIMARY",
+        "RISK_LEVEL": "PRIMARY",
+        "TECHNICAL_COMPLEXITY": "SUPPORTING"
+      },
+      "context": [
+        "IDEA_CORE",
+        "EVALUATION_RUBRIC",
+        "CATEGORY_CONTEXT"
+      ]
+    },
+    {
+      "slug": "performance-agent",
+      "name": "Performance Agent",
+      "kind": "EVALUATOR",
+      "baseline": false,
+      "priority": 50,
+      "tier": "REASONING",
+      "criteria": {
+        "TECHNICAL_COMPLEXITY": "PRIMARY",
+        "RISK_LEVEL": "SUPPORTING"
+      },
+      "context": [
+        "IDEA_CORE",
+        "EVALUATION_RUBRIC",
+        "CATEGORY_CONTEXT"
+      ]
+    },
+    {
+      "slug": "compliance-agent",
+      "name": "Compliance Agent",
+      "kind": "EVALUATOR",
+      "baseline": false,
+      "priority": 80,
+      "tier": "REASONING",
+      "criteria": {
+        "RISK_LEVEL": "PRIMARY",
+        "STRATEGIC_ALIGNMENT": "SUPPORTING"
+      },
+      "context": [
+        "IDEA_CORE",
+        "EVALUATION_RUBRIC",
+        "STRATEGIC_THEMES",
+        "CATEGORY_CONTEXT"
+      ]
+    },
+    {
+      "slug": "risk-agent",
+      "name": "Risk Agent",
+      "kind": "EVALUATOR",
+      "baseline": false,
+      "priority": 70,
+      "tier": "REASONING",
+      "criteria": {
+        "RISK_LEVEL": "PRIMARY"
+      },
+      "context": [
+        "IDEA_CORE",
+        "EVALUATION_RUBRIC",
+        "CATEGORY_CONTEXT"
+      ]
+    },
+    {
+      "slug": "hr-operations-agent",
+      "name": "HR Operations Agent",
+      "kind": "EVALUATOR",
+      "baseline": false,
+      "priority": 65,
+      "tier": "REASONING",
+      "criteria": {
+        "FEASIBILITY": "PRIMARY",
+        "BUSINESS_IMPACT": "SUPPORTING",
+        "RISK_LEVEL": "SUPPORTING"
+      },
+      "context": [
+        "IDEA_CORE",
+        "EVALUATION_RUBRIC",
+        "DEPARTMENT_PROFILE",
+        "CATEGORY_CONTEXT"
+      ]
+    },
+    {
+      "slug": "financial-analyst-agent",
+      "name": "Financial Analyst Agent",
+      "kind": "EVALUATOR",
+      "baseline": false,
+      "priority": 70,
+      "tier": "REASONING",
+      "criteria": {
+        "BUSINESS_IMPACT": "PRIMARY",
+        "COST_EFFORT": "PRIMARY"
+      },
+      "context": [
+        "IDEA_CORE",
+        "EVALUATION_RUBRIC",
+        "CATEGORY_CONTEXT"
+      ]
+    },
+    {
+      "slug": "marketing-strategist-agent",
+      "name": "Marketing Strategist Agent",
+      "kind": "EVALUATOR",
+      "baseline": false,
+      "priority": 60,
+      "tier": "REASONING",
+      "criteria": {
+        "STRATEGIC_ALIGNMENT": "PRIMARY",
+        "BUSINESS_IMPACT": "SUPPORTING"
+      },
+      "context": [
+        "IDEA_CORE",
+        "EVALUATION_RUBRIC",
+        "STRATEGIC_THEMES",
+        "CATEGORY_CONTEXT"
+      ]
+    },
+    {
+      "slug": "market-research-agent",
+      "name": "Market Research Agent",
+      "kind": "EVALUATOR",
+      "baseline": false,
+      "priority": 50,
+      "tier": "REASONING",
+      "criteria": {
+        "BUSINESS_IMPACT": "PRIMARY",
+        "FEASIBILITY": "SUPPORTING"
+      },
+      "context": [
+        "IDEA_CORE",
+        "EVALUATION_RUBRIC",
+        "CATEGORY_CONTEXT"
+      ]
+    },
+    {
+      "slug": "operations-agent",
+      "name": "Operations Agent",
+      "kind": "EVALUATOR",
+      "baseline": false,
+      "priority": 65,
+      "tier": "REASONING",
+      "criteria": {
+        "FEASIBILITY": "PRIMARY",
+        "TECHNICAL_COMPLEXITY": "PRIMARY",
+        "RISK_LEVEL": "PRIMARY"
+      },
+      "context": [
+        "IDEA_CORE",
+        "EVALUATION_RUBRIC",
+        "DEPARTMENT_PROFILE",
+        "CATEGORY_CONTEXT"
+      ]
+    },
+    {
+      "slug": "cost-optimization-agent",
+      "name": "Cost Optimization Agent",
+      "kind": "EVALUATOR",
+      "baseline": false,
+      "priority": 60,
+      "tier": "REASONING",
+      "criteria": {
+        "COST_EFFORT": "PRIMARY",
+        "BUSINESS_IMPACT": "SUPPORTING"
+      },
+      "context": [
+        "IDEA_CORE",
+        "EVALUATION_RUBRIC",
+        "CATEGORY_CONTEXT"
+      ]
+    },
+    {
+      "slug": "employee-experience-agent",
+      "name": "Employee Experience Agent",
+      "kind": "EVALUATOR",
+      "baseline": false,
+      "priority": 55,
+      "tier": "REASONING",
+      "criteria": {
+        "BUSINESS_IMPACT": "PRIMARY",
+        "STRATEGIC_ALIGNMENT": "SUPPORTING"
+      },
+      "context": [
+        "IDEA_CORE",
+        "EVALUATION_RUBRIC",
+        "STRATEGIC_THEMES",
+        "DEPARTMENT_PROFILE",
+        "CATEGORY_CONTEXT"
+      ]
+    },
+    {
+      "slug": "category-classifier",
+      "name": "Category Classifier",
+      "kind": "SYSTEM",
+      "baseline": false,
+      "priority": 50,
+      "tier": "ECONOMICAL",
+      "outputSchema": "category-classification.v1"
+    },
+    {
+      "slug": "synthesis-agent",
+      "name": "Evaluation Synthesis Agent",
+      "kind": "SYSTEM",
+      "baseline": false,
+      "priority": 50,
+      "tier": "ECONOMICAL",
+      "outputSchema": "evaluation-synthesis.v1"
+    },
+    {
+      "slug": "duplicate-adjudicator",
+      "name": "Duplicate Adjudicator",
+      "kind": "SYSTEM",
+      "baseline": false,
+      "priority": 50,
+      "tier": "REASONING",
+      "outputSchema": "duplicate-adjudication.v1"
+    },
+    {
+      "slug": "improvement-synthesizer",
+      "name": "Improvement Synthesizer",
+      "kind": "SYSTEM",
+      "baseline": false,
+      "priority": 50,
+      "tier": "REASONING",
+      "outputSchema": "improvement-suggestions.v1"
+    }
+  ],
+  "categories": [
+    {
+      "code": "DEVELOPMENT",
+      "name": "Development",
+      "selectionMode": "AUTOMATIC",
+      "mandatoryCriteria": [
+        "FEASIBILITY",
+        "TECHNICAL_COMPLEXITY",
+        "RISK_LEVEL"
+      ],
+      "departmentPriors": {
+        "DEV": 0.3,
+        "QA": 0.2
+      },
+      "defaultFor": [
+        "DEV",
+        "QA"
+      ],
+      "agents": {
+        "developer-agent": "MANDATORY",
+        "qa-agent": "MANDATORY",
+        "solution-architect-agent": "DEFAULT",
+        "security-agent": "DEFAULT",
+        "performance-agent": "OPTIONAL"
+      },
+      "description": "Software built or changed by engineering: applications, internal tools, bots, code quality, testing and developer workflow.",
+      "keywords": [
+        "code",
+        "pull request",
+        "unit test",
+        "bot",
+        "app",
+        "api",
+        "refactor",
+        "developer",
+        "testing",
+        "automation",
+        "repository"
+      ]
+    },
+    {
+      "code": "INFRASTRUCTURE",
+      "name": "Infrastructure",
+      "selectionMode": "AUTOMATIC",
+      "mandatoryCriteria": [
+        "FEASIBILITY",
+        "COST_EFFORT"
+      ],
+      "departmentPriors": {
+        "DEVOPS": 0.3
+      },
+      "defaultFor": [
+        "DEVOPS"
+      ],
+      "agents": {
+        "devops-agent": "MANDATORY",
+        "finops-agent": "MANDATORY",
+        "cloud-architect-agent": "DEFAULT",
+        "security-agent": "DEFAULT",
+        "performance-agent": "OPTIONAL"
+      },
+      "description": "Environments, CI/CD, cloud resources, containers, deployment and operational tooling.",
+      "keywords": [
+        "staging",
+        "environment",
+        "ci/cd",
+        "pipeline",
+        "deployment",
+        "container",
+        "cloud",
+        "server",
+        "teardown",
+        "kubernetes",
+        "infrastructure"
+      ]
+    },
+    {
+      "code": "DATABASE",
+      "name": "Database",
+      "selectionMode": "AUTOMATIC",
+      "mandatoryCriteria": [
+        "FEASIBILITY",
+        "RISK_LEVEL"
+      ],
+      "departmentPriors": {
+        "DBA": 0.3
+      },
+      "defaultFor": [
+        "DBA"
+      ],
+      "agents": {
+        "dba-agent": "MANDATORY",
+        "security-agent": "MANDATORY",
+        "performance-agent": "DEFAULT"
+      },
+      "description": "Databases and data stores: schemas, migrations, queries, performance, backups and data copies between environments.",
+      "keywords": [
+        "sql",
+        "database",
+        "migration",
+        "schema",
+        "index",
+        "table",
+        "snapshot",
+        "query",
+        "alter",
+        "backup"
+      ]
+    },
+    {
+      "code": "SECURITY_COMPLIANCE",
+      "name": "Security & Compliance",
+      "selectionMode": "AUTOMATIC",
+      "mandatoryCriteria": [
+        "RISK_LEVEL"
+      ],
+      "departmentPriors": {},
+      "defaultFor": [],
+      "agents": {
+        "security-agent": "MANDATORY",
+        "compliance-agent": "MANDATORY",
+        "risk-agent": "DEFAULT",
+        "dba-agent": "OPTIONAL"
+      },
+      "description": "Protecting systems and data and meeting regulatory or audit obligations: personal data, access control, masking, privacy.",
+      "keywords": [
+        "pii",
+        "privacy",
+        "masking",
+        "compliance",
+        "audit",
+        "security",
+        "aadhaar",
+        "pan",
+        "gdpr",
+        "access control",
+        "encryption"
+      ]
+    },
+    {
+      "code": "HR",
+      "name": "HR",
+      "selectionMode": "AUTOMATIC",
+      "mandatoryCriteria": [
+        "FEASIBILITY",
+        "RISK_LEVEL"
+      ],
+      "departmentPriors": {
+        "HR": 0.3,
+        "PMO": 0.1
+      },
+      "defaultFor": [
+        "HR"
+      ],
+      "agents": {
+        "hr-operations-agent": "MANDATORY",
+        "compliance-agent": "MANDATORY",
+        "business-impact-agent": "DEFAULT",
+        "employee-experience-agent": "OPTIONAL"
+      },
+      "description": "People processes and HR systems: leave, attendance, hiring, onboarding, policies and HRMS data.",
+      "keywords": [
+        "leave",
+        "hrms",
+        "holiday",
+        "attendance",
+        "employee records",
+        "onboarding",
+        "payroll",
+        "ooo",
+        "policy"
+      ]
+    },
+    {
+      "code": "FINANCE",
+      "name": "Finance",
+      "selectionMode": "AUTOMATIC",
+      "mandatoryCriteria": [
+        "BUSINESS_IMPACT",
+        "COST_EFFORT"
+      ],
+      "departmentPriors": {
+        "FIN": 0.3,
+        "PMO": 0.15
+      },
+      "defaultFor": [
+        "FIN",
+        "PMO"
+      ],
+      "agents": {
+        "financial-analyst-agent": "MANDATORY",
+        "risk-agent": "DEFAULT",
+        "compliance-agent": "DEFAULT"
+      },
+      "description": "Money flows: billing, invoicing, budgets, cost recovery, financial reporting and revenue protection.",
+      "keywords": [
+        "invoice",
+        "billing",
+        "finance",
+        "budget",
+        "month-end",
+        "revenue",
+        "cost recovery",
+        "payment"
+      ]
+    },
+    {
+      "code": "MARKETING",
+      "name": "Marketing",
+      "selectionMode": "AUTOMATIC",
+      "mandatoryCriteria": [
+        "STRATEGIC_ALIGNMENT"
+      ],
+      "departmentPriors": {},
+      "defaultFor": [],
+      "agents": {
+        "marketing-strategist-agent": "MANDATORY",
+        "market-research-agent": "DEFAULT",
+        "business-impact-agent": "DEFAULT"
+      },
+      "description": "Brand, campaigns, market positioning, client-facing communication and market research.",
+      "keywords": [
+        "marketing",
+        "campaign",
+        "brand",
+        "customer acquisition",
+        "market",
+        "social media",
+        "lead"
+      ]
+    },
+    {
+      "code": "ADMINISTRATION",
+      "name": "Administration",
+      "selectionMode": "AUTOMATIC",
+      "mandatoryCriteria": [
+        "FEASIBILITY",
+        "COST_EFFORT"
+      ],
+      "departmentPriors": {
+        "ADMIN": 0.3
+      },
+      "defaultFor": [
+        "ADMIN"
+      ],
+      "agents": {
+        "operations-agent": "MANDATORY",
+        "cost-optimization-agent": "MANDATORY",
+        "employee-experience-agent": "DEFAULT"
+      },
+      "description": "Facilities, office services, procurement and general administration.",
+      "keywords": [
+        "office",
+        "facility",
+        "pantry",
+        "coffee",
+        "floor",
+        "procurement",
+        "furniture",
+        "canteen",
+        "parking"
+      ]
+    }
+  ]
+}

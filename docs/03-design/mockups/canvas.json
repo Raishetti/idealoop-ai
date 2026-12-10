@@ -1,0 +1,181 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-08T14:50:00Z"
+ },
+ "title": "IdeaLoop AI \u2014 screen mockups",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 1720,
+   "title": "Idea details \u2014 evaluation (S-13/S-14)",
+   "expand": "fill"
+  },
+  "LiveRun.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 980,
+   "title": "Submission and live agent run (S-12)",
+   "expand": "fill"
+  },
+  "CreateIdea.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 1080,
+   "title": "Create idea with similar-ideas hint (S-10)",
+   "expand": "fill"
+  },
+  "EmployeeHome.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "Employee dashboard (S-04)",
+   "expand": "fill"
+  },
+  "SimilarCompare.dc.html": {
+   "x": 0,
+   "y": 2100,
+   "w": 1440,
+   "h": 1180,
+   "title": "Similar ideas and compare (S-15/S-15a)",
+   "expand": "fill"
+  },
+  "ReviewDetails.dc.html": {
+   "x": 1520,
+   "y": 2100,
+   "w": 1440,
+   "h": 1180,
+   "title": "Review details (S-17/S-18)",
+   "expand": "fill"
+  },
+  "CommitteeDecision.dc.html": {
+   "x": 3040,
+   "y": 2100,
+   "w": 1440,
+   "h": 960,
+   "title": "Committee decision (S-20)",
+   "expand": "fill"
+  },
+  "AgentSelection.dc.html": {
+   "x": 4560,
+   "y": 2100,
+   "w": 1440,
+   "h": 1000,
+   "title": "Agent selection, hybrid mode (S-14b)",
+   "expand": "fill"
+  },
+  "Project.dc.html": {
+   "x": 0,
+   "y": 3650,
+   "w": 1440,
+   "h": 1180,
+   "title": "Implementation project (S-23)",
+   "expand": "fill"
+  },
+  "Analytics.dc.html": {
+   "x": 1520,
+   "y": 3650,
+   "w": 1440,
+   "h": 1460,
+   "title": "Analytics dashboard (S-24)",
+   "expand": "fill"
+  },
+  "AgentDashboard.dc.html": {
+   "x": 0,
+   "y": 5450,
+   "w": 1440,
+   "h": 1000,
+   "title": "Agent dashboard (S-30)",
+   "expand": "fill"
+  },
+  "AgentConfig.dc.html": {
+   "x": 1520,
+   "y": 5450,
+   "w": 1440,
+   "h": 1200,
+   "title": "Agent configuration (S-32)",
+   "expand": "fill"
+  },
+  "Models.dc.html": {
+   "x": 3040,
+   "y": 5450,
+   "w": 1440,
+   "h": 1120,
+   "title": "Model management (S-33)",
+   "expand": "fill"
+  },
+  "Categories.dc.html": {
+   "x": 4560,
+   "y": 5450,
+   "w": 1440,
+   "h": 1320,
+   "title": "Category configuration (S-35)",
+   "expand": "fill"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "LiveRun.dc.html",
+  "CreateIdea.dc.html",
+  "EmployeeHome.dc.html",
+  "SimilarCompare.dc.html",
+  "ReviewDetails.dc.html",
+  "CommitteeDecision.dc.html",
+  "AgentSelection.dc.html",
+  "Project.dc.html",
+  "Analytics.dc.html",
+  "AgentDashboard.dc.html",
+  "AgentConfig.dc.html",
+  "Models.dc.html",
+  "Categories.dc.html"
+ ],
+ "notes": {
+  "t1": {
+   "x": 0,
+   "y": -300,
+   "text": "Employee flow: submit, evaluate, improve",
+   "kind": "title1",
+   "maxW": 5960
+  },
+  "t2": {
+   "x": 0,
+   "y": 1800,
+   "text": "Duplicates, review and committee decisions",
+   "kind": "title1",
+   "maxW": 5960
+  },
+  "t3": {
+   "x": 0,
+   "y": 3350,
+   "text": "Delivery and impact",
+   "kind": "title1",
+   "maxW": 2960
+  },
+  "t4": {
+   "x": 0,
+   "y": 5150,
+   "text": "AI administration: agents, models, categories",
+   "kind": "title1",
+   "maxW": 5960
+  },
+  "n1": {
+   "x": 3040,
+   "y": 3650,
+   "w": 520,
+   "size": "m",
+   "fill": "orange",
+   "text": "Values on these mockups are illustrative (Phase 2 worked example and seed plan), not AI output. Tokens, components and copy rules: docs/03-design/design-system.md and ui-component-specification.md. Marigold marks AI-generated content; pine marks human actions."
+  }
+ },
+ "designSystems": []
+}

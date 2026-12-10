@@ -1,0 +1,108 @@
+{
+  "summary": {
+    "screens": 13,
+    "violations": 0,
+    "serious_or_critical": 0,
+    "keyboard_pass": true,
+    "mobile_overflow_px": {
+      "home": 0,
+      "idea-detail": 0
+    }
+  },
+  "axe": [
+    {
+      "screen": "login",
+      "violations": []
+    },
+    {
+      "screen": "employee-home",
+      "violations": []
+    },
+    {
+      "screen": "idea-form",
+      "violations": []
+    },
+    {
+      "screen": "idea-detail-evaluation",
+      "violations": []
+    },
+    {
+      "screen": "review-queue",
+      "violations": []
+    },
+    {
+      "screen": "review-form",
+      "violations": []
+    },
+    {
+      "screen": "committee-queue",
+      "violations": []
+    },
+    {
+      "screen": "transparency",
+      "violations": []
+    },
+    {
+      "screen": "project-detail",
+      "violations": []
+    },
+    {
+      "screen": "analytics",
+      "violations": []
+    },
+    {
+      "screen": "admin-users",
+      "violations": []
+    },
+    {
+      "screen": "admin-ai-dashboard",
+      "violations": []
+    },
+    {
+      "screen": "admin-categories",
+      "violations": []
+    }
+  ],
+  "keyboard": [
+    {
+      "check": "login: first Tab reaches a form control or skip link",
+      "value": "email",
+      "pass": true
+    },
+    {
+      "check": "app: first Tab is the skip link",
+      "value": "Skip to content",
+      "pass": true
+    },
+    {
+      "check": "skip link moves focus to main",
+      "value": true,
+      "pass": true
+    },
+    {
+      "check": "focused button shows a focus indicator",
+      "value": true,
+      "pass": true
+    },
+    {
+      "check": "modal traps focus over 25 Tab presses",
+      "value": true,
+      "pass": true
+    },
+    {
+      "check": "Escape closes the modal",
+      "value": true,
+      "pass": true
+    },
+    {
+      "check": "focus returns to the opening button",
+      "value": "Record decision",
+      "pass": true
+    },
+    {
+      "check": "tab list responds to arrow keys",
+      "value": "Evaluation",
+      "pass": true
+    }
+  ]
+}

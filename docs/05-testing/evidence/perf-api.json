@@ -1,0 +1,90 @@
+[
+  {
+    "endpoint": "GET /ideas (list, committee)",
+    "requests": 6912,
+    "non2xx": 0,
+    "p50": 13,
+    "p90": 19,
+    "p97_5": 25,
+    "p99": 33,
+    "max": 66,
+    "rps": 691
+  },
+  {
+    "endpoint": "GET /ideas/:id",
+    "requests": 4606,
+    "non2xx": 0,
+    "p50": 21,
+    "p90": 29,
+    "p97_5": 34,
+    "p99": 40,
+    "max": 67,
+    "rps": 461
+  },
+  {
+    "endpoint": "GET /ideas/:id/evaluations/current",
+    "requests": 4499,
+    "non2xx": 0,
+    "p50": 21,
+    "p90": 31,
+    "p97_5": 37,
+    "p99": 41,
+    "max": 81,
+    "rps": 450
+  },
+  {
+    "endpoint": "GET /ideas/:id/similarities",
+    "requests": 17995,
+    "non2xx": 0,
+    "p50": 5,
+    "p90": 8,
+    "p97_5": 10,
+    "p99": 13,
+    "max": 41,
+    "rps": 1800
+  },
+  {
+    "endpoint": "GET /dashboard/me (employee)",
+    "requests": 8956,
+    "non2xx": 0,
+    "p50": 10,
+    "p90": 15,
+    "p97_5": 18,
+    "p99": 22,
+    "max": 38,
+    "rps": 896
+  },
+  {
+    "endpoint": "GET /analytics/summary",
+    "requests": 13423,
+    "non2xx": 0,
+    "p50": 6,
+    "p90": 10,
+    "p97_5": 14,
+    "p99": 16,
+    "max": 65,
+    "rps": 1342
+  },
+  {
+    "endpoint": "GET /analytics/impact",
+    "requests": 11280,
+    "non2xx": 0,
+    "p50": 8,
+    "p90": 13,
+    "p97_5": 16,
+    "p99": 18,
+    "max": 60,
+    "rps": 1128
+  },
+  {
+    "endpoint": "GET /notifications",
+    "requests": 12744,
+    "non2xx": 0,
+    "p50": 7,
+    "p90": 10,
+    "p97_5": 13,
+    "p99": 15,
+    "max": 36,
+    "rps": 1274
+  }
+]

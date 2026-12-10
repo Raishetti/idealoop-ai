@@ -1,0 +1,58 @@
+{
+  "J1": {
+    "status": "PASS",
+    "seconds": 6.6,
+    "steps": 10,
+    "problems": [],
+    "client_errors": [],
+    "stack": "scripted-provider"
+  },
+  "J2": {
+    "status": "PASS",
+    "seconds": 1.5,
+    "steps": 5,
+    "problems": [],
+    "client_errors": [],
+    "stack": "scripted-provider"
+  },
+  "J3": {
+    "status": "PASS",
+    "seconds": 1.8,
+    "steps": 5,
+    "problems": [],
+    "client_errors": [],
+    "stack": "scripted-provider"
+  },
+  "J4": {
+    "status": "PASS",
+    "seconds": 2.8,
+    "steps": 3,
+    "problems": [],
+    "client_errors": [],
+    "stack": "scripted-provider"
+  },
+  "J5": {
+    "status": "PASS",
+    "seconds": 3.5,
+    "steps": 8,
+    "problems": [],
+    "client_errors": [],
+    "stack": "scripted-provider"
+  },
+  "J6": {
+    "status": "PASS",
+    "seconds": 3.5,
+    "steps": 4,
+    "problems": [],
+    "client_errors": [],
+    "stack": "scripted-provider"
+  },
+  "J7": {
+    "status": "PASS",
+    "seconds": 4.1,
+    "steps": 3,
+    "problems": [],
+    "client_errors": [],
+    "stack": "no-ai-provider"
+  }
+}

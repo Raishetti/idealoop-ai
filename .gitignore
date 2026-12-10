@@ -1,0 +1,27 @@
+node_modules/
+dist/
+coverage/
+models/
+*.log
+*.tsbuildinfo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env files — only examples are committed
+.env
+.env.*
+!.env.example
+
+# Neon CLI local state
+.neon
+
+# Editor
+.vscode/settings.json
+*.suo
+*.user
+
+# Local scratch / notes (never commit these)
+users.txt
+provoders seed data
